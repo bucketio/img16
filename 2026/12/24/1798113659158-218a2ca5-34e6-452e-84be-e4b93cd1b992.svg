@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="1510" viewBox="0 0 750 1510" role="img" aria-labelledby="gtta-dg-title gtta-dg-desc">
+<title id="gtta-dg-title">DG：先探索，再带着规则做任务</title>
+<desc id="gtta-dg-desc">部署后、具体用户任务前，生成探索 persona，真实执行动作并记录状态变化，边探索边提炼语言规则，过滤琐碎和重复规则。具体用户任务到来后，把规则附入上下文。10 秒循环只是机制示意，不代表实际探索耗时。</desc>
+<rect x="0" y="0" width="750" height="1510" rx="0" fill="#FCFBF7" stroke="#D6E1DF" stroke-width="2"/>
+<text x="40" y="73" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="41" fill="#183247" font-weight="700" text-anchor="start">DG：把探索变成可用规则</text>
+<text x="40" y="126" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="32" fill="#617680" font-weight="400" text-anchor="start">先接触真实环境，再接具体用户任务</text>
+<rect x="40" y="166" width="670" height="113" rx="18" fill="#FFFFFF" stroke="#D6E1DF" stroke-width="2"/>
+<rect x="40" y="331" width="670" height="150" rx="18" fill="#FFFFFF" stroke="#D6E1DF" stroke-width="2"/>
+<rect x="40" y="533" width="670" height="235" rx="18" fill="#FFFFFF" stroke="#D6E1DF" stroke-width="2"/>
+<rect x="40" y="820" width="670" height="169" rx="18" fill="#FFFFFF" stroke="#D6E1DF" stroke-width="2"/>
+<rect x="40" y="1041" width="670" height="112" rx="18" fill="#FFFFFF" stroke="#D6E1DF" stroke-width="2"/>
+<rect x="40" y="1205" width="670" height="178" rx="18" fill="#FFFFFF" stroke="#D6E1DF" stroke-width="2"/>
+<text x="67" y="212" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="35" fill="#183247" font-weight="650" text-anchor="start">① 部署到陌生环境</text>
+<text x="67" y="257" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="31" fill="#617680" font-weight="400" text-anchor="start">先读取环境说明</text>
+<text x="67" y="379" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="33" fill="#183247" font-weight="650" text-anchor="start">② 任务前，生成探索角色与目标</text>
+<text x="67" y="424" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="30" fill="#617680" font-weight="400" text-anchor="start">Persona：像第一次用网站的人一样</text>
+<text x="67" y="463" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="30" fill="#087F80" font-weight="400" text-anchor="start">试试没选日期就点 Go，会怎样？</text>
+<text x="67" y="582" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="34" fill="#183247" font-weight="650" text-anchor="start">③ 真实状态 → 动作 → 新状态</text>
+<rect x="67" y="619" width="176" height="116" rx="12" fill="#E6F3F0" stroke="#B6D7D2" stroke-width="2"/>
+<text x="155" y="665" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="32" fill="#087F80" font-weight="650" text-anchor="middle">旅行页</text>
+<text x="155" y="710" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="28" fill="#617680" font-weight="400" text-anchor="middle">尚未选日期</text>
+<rect x="287" y="619" width="176" height="116" rx="12" fill="#E6F3F0" stroke="#B6D7D2" stroke-width="2"/>
+<text x="375" y="665" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="32" fill="#087F80" font-weight="650" text-anchor="middle">点击 Go</text>
+<text x="375" y="710" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="28" fill="#617680" font-weight="400" text-anchor="middle">真实执行</text>
+<rect x="507" y="619" width="176" height="116" rx="12" fill="#E6F3F0" stroke="#B6D7D2" stroke-width="2"/>
+<text x="595" y="665" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="32" fill="#087F80" font-weight="650" text-anchor="middle">日期弹窗</text>
+<text x="595" y="710" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="28" fill="#617680" font-weight="400" text-anchor="middle">实际反馈</text>
+<path d="M254 677 H275" fill="none" stroke="#087F80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M263 668 L275 677 L263 686" fill="none" stroke="#087F80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M474 677 H495" fill="none" stroke="#087F80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M483 668 L495 677 L483 686" fill="none" stroke="#087F80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="67" y="869" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="35" fill="#183247" font-weight="650" text-anchor="start">④ 边探索，边提炼规则</text>
+<text x="67" y="919" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="32" fill="#087F80" font-weight="400" text-anchor="start">“主页面尚未选日期时点 Go，</text>
+<text x="67" y="962" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="32" fill="#087F80" font-weight="400" text-anchor="start">会先打开日期选择弹窗。”</text>
+<text x="67" y="1088" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="35" fill="#183247" font-weight="650" text-anchor="start">⑤ 过滤琐碎项与重复项</text>
+<text x="67" y="1131" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="30" fill="#617680" font-weight="400" text-anchor="start">保留清楚、可用的环境规则</text>
+<text x="67" y="1255" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="35" fill="#183247" font-weight="650" text-anchor="start">⑥ 具体用户任务到来</text>
+<text x="67" y="1304" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="33" fill="#087F80" font-weight="600" text-anchor="start">将清理后的规则附入上下文</text>
+<text x="67" y="1353" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="30" fill="#617680" font-weight="400" text-anchor="start">帮助规划；这里不训练新网络</text>
+<path d="M375 294 V314" fill="none" stroke="#087F80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M366 302 L375 314 L384 302" fill="none" stroke="#087F80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M375 496 V516" fill="none" stroke="#087F80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M366 504 L375 516 L384 504" fill="none" stroke="#087F80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M375 783 V803" fill="none" stroke="#087F80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M366 791 L375 803 L384 791" fill="none" stroke="#087F80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M375 1004 V1024" fill="none" stroke="#087F80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M366 1012 L375 1024 L384 1012" fill="none" stroke="#087F80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M375 1168 V1188" fill="none" stroke="#087F80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M366 1176 L375 1188 L384 1176" fill="none" stroke="#087F80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="gtta-dg-stage-1" opacity="0"><animate attributeName="opacity" values="1;1;0;0;0;0;0;0;0;0;0;0;0;1;1" keyTimes="0;0.10;0.12;0.26;0.28;0.43;0.45;0.58;0.60;0.74;0.76;0.92;0.94;0.99;1" calcMode="linear" begin="0s" dur="10s" repeatCount="indefinite"/>
+<rect x="40" y="166" width="670" height="113" rx="18" fill="none" stroke="#087F80" stroke-width="6"/>
+</g>
+<g id="gtta-dg-stage-2" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0;0;0;0;0;0;0;0;0;0" keyTimes="0;0.10;0.12;0.26;0.28;0.43;0.45;0.58;0.60;0.74;0.76;0.92;0.94;0.99;1" calcMode="linear" begin="0s" dur="10s" repeatCount="indefinite"/>
+<rect x="40" y="331" width="670" height="150" rx="18" fill="none" stroke="#087F80" stroke-width="6"/>
+</g>
+<g id="gtta-dg-stage-3" opacity="0"><animate attributeName="opacity" values="0;0;0;0;1;1;0;0;0;0;0;0;0;0;0" keyTimes="0;0.10;0.12;0.26;0.28;0.43;0.45;0.58;0.60;0.74;0.76;0.92;0.94;0.99;1" calcMode="linear" begin="0s" dur="10s" repeatCount="indefinite"/>
+<rect x="40" y="533" width="670" height="235" rx="18" fill="none" stroke="#087F80" stroke-width="6"/>
+</g>
+<g id="gtta-dg-stage-4" opacity="0"><animate attributeName="opacity" values="0;0;0;0;0;0;1;1;0;0;0;0;0;0;0" keyTimes="0;0.10;0.12;0.26;0.28;0.43;0.45;0.58;0.60;0.74;0.76;0.92;0.94;0.99;1" calcMode="linear" begin="0s" dur="10s" repeatCount="indefinite"/>
+<rect x="40" y="820" width="670" height="169" rx="18" fill="none" stroke="#087F80" stroke-width="6"/>
+</g>
+<g id="gtta-dg-stage-5" opacity="0"><animate attributeName="opacity" values="0;0;0;0;0;0;0;0;1;1;0;0;0;0;0" keyTimes="0;0.10;0.12;0.26;0.28;0.43;0.45;0.58;0.60;0.74;0.76;0.92;0.94;0.99;1" calcMode="linear" begin="0s" dur="10s" repeatCount="indefinite"/>
+<rect x="40" y="1041" width="670" height="112" rx="18" fill="none" stroke="#087F80" stroke-width="6"/>
+</g>
+<g id="gtta-dg-stage-6" opacity="0"><animate attributeName="opacity" values="0;0;0;0;0;0;0;0;0;0;1;1;0;0;0" keyTimes="0;0.10;0.12;0.26;0.28;0.43;0.45;0.58;0.60;0.74;0.76;0.92;0.94;0.99;1" calcMode="linear" begin="0s" dur="10s" repeatCount="indefinite"/>
+<rect x="40" y="1205" width="670" height="178" rx="18" fill="none" stroke="#087F80" stroke-width="6"/>
+</g>
+<text x="40" y="1450" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="28" fill="#617680" font-weight="400" text-anchor="start">旅行页是机制示意；规则来自真实交互反馈</text>
+<text x="40" y="1491" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="28" fill="#617680" font-weight="400" text-anchor="start">10 秒循环，不代表实际探索耗时</text>
+</svg>
